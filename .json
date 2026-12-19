@@ -4,7 +4,7 @@
   "name": "php",
   "root": "/php",
   "semver": {
-    "version": "8.6.0"
+    "version": "8.6.1"
   },
   "readme": {
     "description": "run php with php-fpm rootless and distroless.",
